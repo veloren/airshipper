@@ -141,6 +141,6 @@ cratesio:
     name: registry.gitlab.com/veloren/veloren-docker-ci/base/linux-x86_64:${CACHE_IMAGE_TAG}
   tags: ["veloren/*", "publish", "trusted"]
   before_script:
-    - echo "" # Override before_script in .gitlab-ci.yml
+    - source ${HOME}/.cargo/env
   script:
     - CARGO_REGISTRY_TOKEN=${VELOREN_BOT_CRATES_IO_ACCESS_TOKEN} cargo publish --package airshipper --dry-run

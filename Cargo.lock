@@ -57,7 +57,7 @@ dependencies = [
 
 [[package]]
 name = "airshipper"
-version = "0.17.0"
+version = "0.18.1"
 dependencies = [
  "bytes",
  "bytesize",
@@ -109,7 +109,7 @@ dependencies = [
 
 [[package]]
 name = "airshipper-server"
-version = "0.17.0"
+version = "0.18.1"
 dependencies = [
  "axum",
  "bytes",

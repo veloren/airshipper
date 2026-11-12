@@ -1,13 +1,13 @@
 [package]
 name = "airshipper"
 description = "Provides automatic updates for the voxel RPG Veloren."
-version = "0.18.1"
-edition = "2024"
+version.workspace = true
+edition.workspace = true
 publish = true
 default-run = "airshipper"
 exclude = ["assets/fonts/GoNotoCurrent.ttf"]
 
-license = "GPL-3.0"
+license.workspace = true
 homepage = "https://veloren.net"
 repository = "https://gitlab.com/veloren/airshipper"
 

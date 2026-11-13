@@ -4,6 +4,11 @@ cargo-features = []
 members = ["client", "server"]
 resolver = "2"
 
+[workspace.package]
+version = "0.18.1"
+edition = "2024"
+license = "GPL-3.0"
+
 
 [profile.dev]
 opt-level = 1

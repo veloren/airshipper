@@ -24,8 +24,8 @@ docker:
     - /kaniko/executor --context $CI_PROJECT_DIR --dockerfile $CI_PROJECT_DIR/server/Dockerfile --destination "${CI_REGISTRY_IMAGE}/server:${CI_COMMIT_REF_NAME}"
 
 .publish-before-script: &publish-before-script
-  - export CRATES_VERSION=$(grep -Po '^version = "\K[0-9]+\.[0-9]+\.[0-9]+(?="$)' -m 1 Cargo.toml)
-  - [[ $CI_COMMIT_TAG == v$CRATES_VERSION ]]
+  - export CRATES_VERSION=$(grep -Ei "^version = \".*\"" -m 1 Cargo.toml | grep -oEi "[0-9]+\.[0-9]+\.[0-9]+")
+  - test "$CI_COMMIT_TAG" = "v$CRATES_VERSION"
 
 gitlab_release:
   extends: .treleasetag
